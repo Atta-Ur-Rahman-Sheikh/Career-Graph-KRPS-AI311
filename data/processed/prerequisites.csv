@@ -1,0 +1,29 @@
+skill_id,prerequisite_id,rationale,source_url
+MachineLearning,Statistics,Use probability and statistics to interpret predictions.,https://developers.google.com/machine-learning/crash-course/prereqs-and-prework
+MachineLearning,PythonProgramming,The practical ML route uses Python exercises.,https://developers.google.com/machine-learning/crash-course/prereqs-and-prework
+Pandas,PythonProgramming,Work with Python data frames.,https://developers.google.com/machine-learning/crash-course/prereqs-and-prework
+NumPy,PythonProgramming,Manipulate arrays in Python.,https://developers.google.com/machine-learning/crash-course/prereqs-and-prework
+ModelTraining,MachineLearning,Understand the learning objective before fitting a classifier.,https://www.tensorflow.org/tutorials/keras/classification
+ModelEvaluation,MachineLearning,Understand predictions and targets before scoring a model.,https://scikit-learn.org/stable/getting_started.html
+AIAgents,LargeLanguageModels,Start with language models for the LLM agent route.,https://huggingface.co/learn/agents-course/unit1/what-are-agents
+PromptEngineering,LargeLanguageModels,Understand model inputs before refining prompts.,https://huggingface.co/learn/agents-course/unit1/what-are-llms
+JavaScript,HTML,Use a page to practise interactive browser scripting.,https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting
+JavaScript,CSS,Understand the styles changed by browser scripts.,https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting
+TypeScript,JavaScript,Learn the JavaScript syntax that TypeScript extends.,https://www.typescriptlang.org/docs/handbook/intro.html
+React,JavaScript,Learn functions and events before writing React components.,https://nextjs.org/learn/react-foundations
+NextJS,React,Build React components before composing Next.js pages.,https://nextjs.org/learn/react-foundations
+Flutter,DartProgramming,Write Dart before building Flutter widgets.,https://docs.flutter.dev/get-started/learn-flutter
+FastAPI,PythonProgramming,Define request handlers with Python functions.,https://fastapi.tiangolo.com/tutorial/first-steps/
+Django,PythonProgramming,Work with Python modules and functions before views.,https://docs.djangoproject.com/en/stable/intro/tutorial01/
+ObjectOrientedProgramming,ProgrammingFundamentals,Use variables and functions before implementing classes.,https://docs.python.org/3/tutorial/classes.html
+Docker,Containerization,Understand isolation and images before using Docker.,https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/
+Kubernetes,Containerization,Understand containers before orchestrating workloads.,https://kubernetes.io/docs/concepts/overview/
+CICD,Git,Use commits and branches to trigger workflows on the GitHub route.,https://docs.github.com/en/actions/get-started/understand-github-actions
+APITesting,APIIntegration,Identify the request and response before defining assertions.,https://www.postman.com/api-platform/api-testing/
+TestAutomation,TestDesign,Define expected behavior before automating checks.,https://www.postman.com/api-platform/api-testing/
+Postman,APIIntegration,Understand responses before scripting checks in Postman.,https://learning.postman.com/docs/tests-and-scripts/write-scripts/test-scripts/
+SQL,RelationalDatabases,Understand tables and rows before querying them.,https://www.postgresql.org/docs/current/tutorial-concepts.html
+PostgreSQL,SQL,Use SQL statements to work with PostgreSQL.,https://www.postgresql.org/docs/current/tutorial-sql.html
+ETL,SQL,Use SQL for transformations in a relational data pipeline.,https://www.ibm.com/think/topics/etl
+Redshift,SQL,Query warehouse tables through the SQL interface.,https://docs.aws.amazon.com/redshift/latest/dg/c_redshift-and-postgres-sql.html
+Dashboard,DataVisualization,Choose measures and chart types before assembling a dashboard.,https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/

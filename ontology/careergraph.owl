@@ -1,0 +1,765 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:nodeID="cb10dd84c4de470be456003d7ecb1f15a4e6e67850ffd9551aeb650fe5338e8d619">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb111666ab69309fc265f0d131f019c5e2e3ab07e25599666e0f5f6b90712063b73">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="cb1301c33ac7a0448c8b285c787a27b1d2edaf6b7fb779228804816555890e9e3de"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb126295d119a3435ce8a1a9420d466e5dc9ce039a7af6273634e28a1db8a094b52">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="cbf17d6258b9a1c085295c922c8d839f0031feb3db908daa164353dcf3aef7755f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb12b015d0b918e138666aed962b44edc4e27867d8e1a25514615282c333692d8fb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="cb13bbda819bb7e630b20262ac0e8dc60fdc941162bf661917069ce1f01f14e7ff5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1301c33ac7a0448c8b285c787a27b1d2edaf6b7fb779228804816555890e9e3de">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdf:rest rdf:nodeID="cbd7c96744b860be374134b6eeace4a6009e3d5947219e59b3c009836ad1012775"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb133cc8f7f664dccbc1e2ca870f7109019c267f029349f5ebcaf60e3b3d6bb3506">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="cb149a4efef532a5b15f7cc8cd21a785d011421311fbfea2cdb62e7a0f675f29237"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb13a8ad6ed3c35fc79110e9156eafee6344704faa3fed71c7bc6aa3d03544d8134">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="cbf1f0ba37cbe932cb4cb864125b7cc501d6d17a87d9a3caeaedd58864759a23c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb13bbda819bb7e630b20262ac0e8dc60fdc941162bf661917069ce1f01f14e7ff5">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <rdf:rest rdf:nodeID="cb154852ab02ff67bbacdd33970c396bff3581a40041ee10ac648b1d54396cc175a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1475a2ffdd6485fea701eafafdc91f352e1a75d239386c4bc5402881d57ad0501">
+    <rdf:first rdf:nodeID="cb22eb28c09c36cbf61bc8620b8e0a3b1680e87068913fb9846d1936a2397ede0e3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb149a4efef532a5b15f7cc8cd21a785d011421311fbfea2cdb62e7a0f675f29237">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <rdf:rest rdf:nodeID="cb1789e07f687a485c3a980d149b5da5182b81e6c8381891eba9d57bc529b419275"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb154852ab02ff67bbacdd33970c396bff3581a40041ee10ac648b1d54396cc175a">
+    <rdf:first rdf:nodeID="cb253208ebfd237a89c9e1e0a42a32a0aa5bdc10be4d2dc12b336c4b3f864092234"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1789e07f687a485c3a980d149b5da5182b81e6c8381891eba9d57bc529b419275">
+    <rdf:first rdf:nodeID="cb3f2afc6e8c00d48788dfd8ef2edcf9b3217fd4c4944ec1c41fc8d41cb77011219"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1871b85ed29c8a03e7a927b04a35cfa518baf4ab103a6b3378a48f91b7c981ea9">
+    <rdf:first rdf:nodeID="cb10dd84c4de470be456003d7ecb1f15a4e6e67850ffd9551aeb650fe5338e8d619"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb188e7b57598921177607b076990843b98fb6a6bd7d817a223d39127e91069b691">
+    <rdf:first rdf:nodeID="cb1ed61dd4cf899a79d8baa88b2b855f90a591564ba7e642f1a726991e28e2679a6"/>
+    <rdf:rest rdf:nodeID="cb1475a2ffdd6485fea701eafafdc91f352e1a75d239386c4bc5402881d57ad0501"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb18bc1ce634dbe810238431b461bfaab7ed3d2f600a46bfd726135f4c70db5f1fa">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#MLRole"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb18d736d9aeda241287aad189742250bfd8ec767b815d0533394d24327eb37affd">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#TechnicalPosting"/>
+    <rdf:rest rdf:nodeID="cb1b6f14b3a096447075d73f41a11336b5f1ca7e5738729b446994c3c04f7c46173"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb19cba74fb0bec4819e40dc9859cf1ff4be0800afd1d8f6692ad4d380706ec012b">
+    <rdf:first rdf:nodeID="cb25d9ee4238db1940c2d461912d45ef41d3d529039060ebb30aa49b7d9221ca200"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1b6f14b3a096447075d73f41a11336b5f1ca7e5738729b446994c3c04f7c46173">
+    <rdf:first rdf:nodeID="cb25dd808a57ebf3458714b95f3c8fbbaf863908480b55caee8430405e7db6f604b"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1ed61dd4cf899a79d8baa88b2b855f90a591564ba7e642f1a726991e28e2679a6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#hasCoreCandidate"/>
+    <owl:someValuesFrom rdf:resource="https://example.org/careergraph/ontology#FrontendSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb20ba927f33a4f6033bd38a1680727a330aa5300f9e4d00b0bd74b50ba3548b0d7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#advertisesRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb20c88d46f5cff9e8f895ea09a705102a1cb8d4c881c1facca25590f6dcdd1071f">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdf:rest rdf:nodeID="cbeadca7dc5d8a950cc1c4997ef9550ee6a0a72bda3f665cb55ed6e32e666e477e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2102e38de487278afd5dee4a1d3a2634492882245a235747d2f63917b5ba2498d">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <rdf:rest rdf:nodeID="cb19cba74fb0bec4819e40dc9859cf1ff4be0800afd1d8f6692ad4d380706ec012b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb22eb28c09c36cbf61bc8620b8e0a3b1680e87068913fb9846d1936a2397ede0e3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#hasCoreCandidate"/>
+    <owl:someValuesFrom rdf:resource="https://example.org/careergraph/ontology#BackendSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb253208ebfd237a89c9e1e0a42a32a0aa5bdc10be4d2dc12b336c4b3f864092234">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#hasCoreCandidate"/>
+    <owl:someValuesFrom rdf:resource="https://example.org/careergraph/ontology#DataSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb25d9ee4238db1940c2d461912d45ef41d3d529039060ebb30aa49b7d9221ca200">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#hasCoreCandidate"/>
+    <owl:someValuesFrom rdf:resource="https://example.org/careergraph/ontology#MLSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb25dd808a57ebf3458714b95f3c8fbbaf863908480b55caee8430405e7db6f604b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#requiresSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb25fb7f91bd8271e302dcc28dc9a3be86b6b950de5edac4cc2cf99737f84b565d3">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#DataAnalysisSkill"/>
+    <rdf:rest rdf:nodeID="cbe686d77248b0910b803a1fa84d3dc3c6077c1e7bce16a3652c7b28819645944f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb29aee6683511c8c5030956dbdd393b717c174f3231b89a907ed0b332e244812b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#requiresSkill"/>
+    <owl:someValuesFrom rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb29e3d6b3130a7401e539889896dce9d94fcce07250be69dec9de33b353a5378f8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#summaryRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2bf6e98cbfbfb7703ecfb9f1f953a7929440ef6d3340999dd7bddbadca45409ac">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#priorSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2c45ef27dcd6eb025e1539c6cf86afd92f0ee0252e3a975ffa17d20b211d7da19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#summarySkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2d86b5c044da7d9d579e877888d0671c9f4805efdcb81880db96447126ef29465">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#teachesSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb2fbd181ff153bca73b5bb0ad54b9853ecfe313670e0bef1c23a5a15853191a076">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#postedBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb31339191dfe5f6bac28b83992b7fa7583ac5b9d8366a8d356a9c2ba3611e8d474">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#coreCandidate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb32e1c1daf991dfe6bd24e65a1b602af23a2cb9676dafe8e018754339c5cf76cc7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#learningTarget"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb335eb19077b7162e90d9872f172529a18fce5e10aed5b86e8252c122dde711ec7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#hasImportance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb340076234edc333def6d417dccfe3b3711f7500cf9c9b34748e114510c7ad0dfd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#observedSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb36ee6218cf15ae5e993b61d96edd1e32ee325ca3a0d86193ff4089722afd0e0c9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#evidenceFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb3f2afc6e8c00d48788dfd8ef2edcf9b3217fd4c4944ec1c41fc8d41cb77011219">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <owl:onProperty rdf:resource="https://example.org/careergraph/ontology#hasCoreCandidate"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb90bf0968e281c8a1d58ac05ab653557b9f32de0e35e472b2e707983f4d44e467">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="cb25fb7f91bd8271e302dcc28dc9a3be86b6b950de5edac4cc2cf99737f84b565d3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cba8d3900ccd86801c6e71138b78ac35db58989cf5f622c3f86bd926f89dcf96ba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="cb2102e38de487278afd5dee4a1d3a2634492882245a235747d2f63917b5ba2498d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbca992c3ae3207a9fd385ba1bbcef9f02be92e455f53dc6b90bb93caec62e1aaa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="cb20c88d46f5cff9e8f895ea09a705102a1cb8d4c881c1facca25590f6dcdd1071f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbd406681383512b6c976edc428bed8a2f4bd79ccb6de0094fa4ace13719148c11">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <rdf:rest rdf:nodeID="cb1871b85ed29c8a03e7a927b04a35cfa518baf4ab103a6b3378a48f91b7c981ea9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbd7c96744b860be374134b6eeace4a6009e3d5947219e59b3c009836ad1012775">
+    <rdf:first rdf:nodeID="cb29aee6683511c8c5030956dbdd393b717c174f3231b89a907ed0b332e244812b2"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbe686d77248b0910b803a1fa84d3dc3c6077c1e7bce16a3652c7b28819645944f">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#DataEngineeringSkill"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbe888e6f0863fd3a3065cf06e0e9560ba4406aea8efaf4919a2953a70980a5cf4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="cb18d736d9aeda241287aad189742250bfd8ec767b815d0533394d24327eb37affd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbeadca7dc5d8a950cc1c4997ef9550ee6a0a72bda3f665cb55ed6e32e666e477e">
+    <rdf:first rdf:nodeID="cb31339191dfe5f6bac28b83992b7fa7583ac5b9d8366a8d356a9c2ba3611e8d474"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbf17d6258b9a1c085295c922c8d839f0031feb3db908daa164353dcf3aef7755f">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#DataRole"/>
+    <rdf:rest rdf:nodeID="cb18bc1ce634dbe810238431b461bfaab7ed3d2f600a46bfd726135f4c70db5f1fa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbf1f0ba37cbe932cb4cb864125b7cc501d6d17a87d9a3caeaedd58864759a23c8">
+    <rdf:first rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <rdf:rest rdf:nodeID="cb188e7b57598921177607b076990843b98fb6a6bd7d817a223d39127e91069b691"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbff9de7a0703a62f75b3a11572cd1e783ed4ce66ebf113d5c598c0082eb4934d9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="cbd406681383512b6c976edc428bed8a2f4bd79ccb6de0094fa4ace13719148c11"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#broadMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#BackendSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Backend Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#City">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">City</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://schema.org/City"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#CloudSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Cloud Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#Company">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Company</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#ComputingField">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Computing Field</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#CoreSummary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Core Summary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <owl:equivalentClass rdf:nodeID="cbca992c3ae3207a9fd385ba1bbcef9f02be92e455f53dc6b90bb93caec62e1aaa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#DataAnalysisSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Data Analysis Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#DataEngineeringSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Data Engineering Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#DataOrMLRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Data Or ML Role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <owl:equivalentClass rdf:nodeID="cb126295d119a3435ce8a1a9420d466e5dc9ce039a7af6273634e28a1db8a094b52"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#DataRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Data Role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <owl:equivalentClass rdf:nodeID="cb12b015d0b918e138666aed962b44edc4e27867d8e1a25514615282c333692d8fb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#DataSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Data Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+    <owl:equivalentClass rdf:nodeID="cb90bf0968e281c8a1d58ac05ab653557b9f32de0e35e472b2e707983f4d44e467"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#DatabaseSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Database Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#DatabaseSystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Database System</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#Technology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#DevOpsSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Dev Ops Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#EntryLevelPosting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Entry Level Posting</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#ExperienceLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Experience Level</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#Framework">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Framework</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#Technology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#FrontendSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Frontend Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#FullStackRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Full Stack Role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <owl:equivalentClass rdf:nodeID="cb13a8ad6ed3c35fc79110e9156eafee6344704faa3fed71c7bc6aa3d03544d8134"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#GenerativeAISkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Generative AI Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#Importance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Importance</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#JobPosting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">One distinct advertisement in the source sample.</rdfs:comment>
+    <rdfs:label xml:lang="en">Job Posting</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb20ba927f33a4f6033bd38a1680727a330aa5300f9e4d00b0bd74b50ba3548b0d7"/>
+    <rdfs:subClassOf rdf:nodeID="cb2fbd181ff153bca73b5bb0ad54b9853ecfe313670e0bef1c23a5a15853191a076"/>
+    <rdfs:subClassOf rdf:resource="https://schema.org/JobPosting"/>
+    <owl:disjointWith rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#JobRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A normalized career track shared by multiple postings.</rdfs:comment>
+    <rdfs:label xml:lang="en">Job Role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#LearningRoadmap">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Learning Roadmap</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#Library">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Library</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#Technology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#MLRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">ML Role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <owl:equivalentClass rdf:nodeID="cba8d3900ccd86801c6e71138b78ac35db58989cf5f622c3f86bd926f89dcf96ba"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#MLSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">ML Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#MobileSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Mobile Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#MultiSkillRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Multi Skill Role</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <owl:equivalentClass rdf:nodeID="cb133cc8f7f664dccbc1e2ca870f7109019c267f029349f5ebcaf60e3b3d6bb3506"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#NonTechnicalSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Non Technical Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <owl:equivalentClass rdf:nodeID="cbff9de7a0703a62f75b3a11572cd1e783ed4ce66ebf113d5c598c0082eb4934d9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#Platform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Platform</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#Technology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#PrerequisiteAdvice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A sourced learning sequence for a particular study route.</rdfs:comment>
+    <rdfs:label xml:lang="en">Prerequisite Advice</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb2bf6e98cbfbfb7703ecfb9f1f953a7929440ef6d3340999dd7bddbadca45409ac"/>
+    <rdfs:subClassOf rdf:nodeID="cb32e1c1daf991dfe6bd24e65a1b602af23a2cb9676dafe8e018754339c5cf76cc7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#ProgrammingLanguage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Programming Language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#Technology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#ProgrammingSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Programming Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#RoadmapStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Roadmap Step</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb2d86b5c044da7d9d579e877888d0671c9f4805efdcb81880db96447126ef29465"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#RoleSkillSummary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Counts for one role and skill over all sampled ads for that role.</rdfs:comment>
+    <rdfs:label xml:lang="en">Role Skill Summary</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb29e3d6b3130a7401e539889896dce9d94fcce07250be69dec9de33b353a5378f8"/>
+    <rdfs:subClassOf rdf:nodeID="cb2c45ef27dcd6eb025e1539c6cf86afd92f0ee0252e3a975ffa17d20b211d7da19"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#Skill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A capability, including an ability to use a specific technology.</rdfs:comment>
+    <rdfs:label xml:lang="en">Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <owl:disjointWith rdf:resource="https://example.org/careergraph/ontology#Technology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#SkillEvidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">One posting and skill pair with its interpreted importance.</rdfs:comment>
+    <rdfs:label xml:lang="en">Skill Evidence</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="cb335eb19077b7162e90d9872f172529a18fce5e10aed5b86e8252c122dde711ec7"/>
+    <rdfs:subClassOf rdf:nodeID="cb340076234edc333def6d417dccfe3b3711f7500cf9c9b34748e114510c7ad0dfd"/>
+    <rdfs:subClassOf rdf:nodeID="cb36ee6218cf15ae5e993b61d96edd1e32ee325ca3a0d86193ff4089722afd0e0c9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#SoftSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Soft Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#SoftwareEngineeringSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Software Engineering Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#Student">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Student</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#TechnicalOnlyPosting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Needs positive evidence that all requirements are technical. Missing data cannot establish this.</rdfs:comment>
+    <rdfs:label xml:lang="en">Technical Only Posting</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <owl:equivalentClass rdf:nodeID="cbe888e6f0863fd3a3065cf06e0e9560ba4406aea8efaf4919a2953a70980a5cf4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#TechnicalPosting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Technical Posting</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <owl:equivalentClass rdf:nodeID="cb111666ab69309fc265f0d131f019c5e2e3ab07e25599666e0f5f6b90712063b73"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#TechnicalSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Technical Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <owl:disjointWith rdf:resource="https://example.org/careergraph/ontology#SoftSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#Technology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Technology</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#TestingSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Testing Skill</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#Tool">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Tool</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/careergraph/ontology#Technology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#WorkMode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Work Mode</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#advertisesRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#belongsToField">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#ComputingField"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#collectedOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#companyName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#Company"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#coreCandidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#countryCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#City"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#directPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/careergraph/ontology#hasPrerequisite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#evidenceFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#SkillEvidence"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#firstPublished">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#hasCoreCandidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Required by at least half the sampled ads for this role. A provisional signal.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#hasEvidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Each annotation belongs to a single posting.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#SkillEvidence"/>
+    <owl:inverseOf rdf:resource="https://example.org/careergraph/ontology#evidenceFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#hasExperienceLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#ExperienceLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#hasImportance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#SkillEvidence"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Importance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#hasRoadmap">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Each personalized plan has a single owner.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#Student"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#LearningRoadmap"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#hasSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#Student"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#hasStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#LearningRoadmap"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#RoadmapStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#hasWorkMode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#WorkMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#jobTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#learningTarget">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#PrerequisiteAdvice"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#locatedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#City"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#locationText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#maxYears">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#mentionedCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#mentionsSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Includes options and incidental mentions.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#minYears">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#observedSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#SkillEvidence"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#optionCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#postedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Company"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#preferredCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#priorSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#PrerequisiteAdvice"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#rationale">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#PrerequisiteAdvice"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#requiredCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#requiredShare">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#requiresSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Only Required annotations of a specific posting.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#JobPosting"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/careergraph/ontology#mentionsSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#rolePostings">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#skillName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#stepIndex">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoadmapStep"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#summaryRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#summarySkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoleSkillSummary"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#targetsRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#Student"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#JobRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#teachesSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#RoadmapStep"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/ontology#usesTechnology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/careergraph/ontology#Skill"/>
+    <rdfs:range rdf:resource="https://example.org/careergraph/ontology#Technology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/careergraph/schema">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">CareerGraph schema. Controlled individuals and their enumeration axioms are in the two instance files.</rdfs:comment>
+    <rdfs:label xml:lang="en">CareerGraph | schema</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/City">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/JobPosting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

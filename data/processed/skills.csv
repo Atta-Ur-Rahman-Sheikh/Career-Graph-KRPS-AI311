@@ -1,0 +1,149 @@
+skill_id,skill_name,category
+ABTesting,A/B testing,DataAnalysisSkill
+Agile,Agile development,SoftwareEngineeringSkill
+AIAgents,AI agent development,GenerativeAISkill
+AIAssistedCoding,AI-assisted coding,SoftwareEngineeringSkill
+Airflow,Workflow orchestration with Airflow,DataEngineeringSkill
+Android,Android development,MobileSkill
+Angular,Angular development,FrontendSkill
+Ansible,Configuration management with Ansible,DevOpsSkill
+APIIntegration,API development or integration,BackendSkill
+APITesting,API testing,TestingSkill
+Athena,Amazon Athena usage,DataEngineeringSkill
+AWS,Amazon Web Services usage,CloudSkill
+AWSIoT,AWS IoT usage,CloudSkill
+Azure,Microsoft Azure usage,CloudSkill
+AzureDataFactory,Azure Data Factory usage,DataEngineeringSkill
+AzureDevOps,Azure DevOps usage,DevOpsSkill
+AzureSQL,Azure SQL usage,DataEngineeringSkill
+Bash,Bash scripting,ProgrammingSkill
+BDD,Behavior-driven development,TestingSkill
+Bedrock,Amazon Bedrock usage,GenerativeAISkill
+BigQuery,BigQuery usage,DataEngineeringSkill
+CICD,Continuous integration and delivery,DevOpsSkill
+CloudMigration,Cloud migration,CloudSkill
+CloudSecurity,Cloud security,CloudSkill
+Communication,Communication,SoftSkill
+Compose,Compose Multiplatform development,MobileSkill
+Containerization,Containerization,DevOpsSkill
+CrossPlatformMobileDevelopment,Cross-platform mobile development,MobileSkill
+CSharp,C# programming,ProgrammingSkill
+CSS,CSS styling,FrontendSkill
+Cypress,Cypress testing,TestingSkill
+DartProgramming,Dart programming,ProgrammingSkill
+Dashboard,Dashboard development,DataAnalysisSkill
+DataAnalysis,Data analysis,DataAnalysisSkill
+Databases,Database integration and management,DatabaseSkill
+DataModeling,Data modeling,DataEngineeringSkill
+DataPipelines,Pipeline development and operation,DataEngineeringSkill
+DataQuality,Data quality and validation,DataEngineeringSkill
+DataStructuresAndAlgorithms,Data structures and algorithms,SoftwareEngineeringSkill
+DataVisualization,Data visualization,DataAnalysisSkill
+DataWarehousing,Data warehousing,DataEngineeringSkill
+Datorama,Salesforce Datorama reporting,DataAnalysisSkill
+DAX,DAX calculations,DataAnalysisSkill
+Dbt,Data transformation with dbt,DataEngineeringSkill
+Debugging,Debugging,SoftwareEngineeringSkill
+DeepLearning,Deep learning,MLSkill
+DesignPatterns,Software design patterns,SoftwareEngineeringSkill
+Django,Django development,BackendSkill
+Docker,Docker usage,DevOpsSkill
+DotNet,.NET development,BackendSkill
+ETL,ETL and ELT development,DataEngineeringSkill
+Excel,Excel analysis,DataAnalysisSkill
+Fabric,Microsoft Fabric usage,DataEngineeringSkill
+FastAPI,FastAPI development,BackendSkill
+FeatureEngineering,Feature engineering,MLSkill
+Firebase,Firebase integration,MobileSkill
+Flask,Flask development,BackendSkill
+Flutter,Flutter development,MobileSkill
+GA4,Google Analytics 4 usage,DataAnalysisSkill
+Git,Version control with Git,SoftwareEngineeringSkill
+Glue,AWS Glue usage,DataEngineeringSkill
+Go,Go programming,ProgrammingSkill
+GoogleCloud,Google Cloud usage,CloudSkill
+GraphQL,GraphQL development,BackendSkill
+Hadoop,Hadoop usage,DataEngineeringSkill
+Hex,Hex analytics,DataAnalysisSkill
+HTML,HTML markup,FrontendSkill
+Incident,Incident response,DevOpsSkill
+InfrastructureAsCode,Infrastructure as code,DevOpsSkill
+IntegrationTest,Integration testing,TestingSkill
+Java,Java programming,ProgrammingSkill
+JavaScript,JavaScript programming,ProgrammingSkill
+Jenkins,Jenkins automation,DevOpsSkill
+Jira,Issue tracking with Jira,TestingSkill
+Kafka,Kafka event streaming,DataEngineeringSkill
+Katalon,Katalon testing,TestingSkill
+Keras,Keras usage,MLSkill
+Kotlin,Kotlin programming,ProgrammingSkill
+Kubernetes,Kubernetes operations,DevOpsSkill
+LangChain,LangChain development,GenerativeAISkill
+LargeLanguageModels,Large language model integration,GenerativeAISkill
+Linux,Linux administration,DevOpsSkill
+Looker,Looker reporting,DataAnalysisSkill
+MachineLearning,Applied machine learning,MLSkill
+ManualTest,Manual testing,TestingSkill
+MCP,Model Context Protocol integration,GenerativeAISkill
+Microservices,Microservices development,BackendSkill
+MobileSecurity,Mobile application security,MobileSkill
+MobileTesting,Mobile application testing,TestingSkill
+ModelDeployment,Model deployment,MLSkill
+ModelEvaluation,Model evaluation,MLSkill
+ModelTraining,Model training,MLSkill
+MongoDB,MongoDB usage,DatabaseSkill
+MySQL,MySQL usage,DatabaseSkill
+Networks,Networking fundamentals,CloudSkill
+NextJS,Next.js development,FrontendSkill
+NLP,Natural language processing,MLSkill
+NodeJS,Node.js development,BackendSkill
+NoSQL,NoSQL databases,DatabaseSkill
+NumPy,Numerical computing with NumPy,DataAnalysisSkill
+ObjectOrientedProgramming,Object-oriented design and programming,SoftwareEngineeringSkill
+Pandas,Data manipulation with pandas,DataAnalysisSkill
+PHP,PHP programming,ProgrammingSkill
+Playwright,Playwright testing,TestingSkill
+PostgreSQL,PostgreSQL usage,DatabaseSkill
+Postman,Postman usage,TestingSkill
+PowerAutomate,Power Automate usage,DataAnalysisSkill
+PowerBI,Power BI reporting,DataAnalysisSkill
+ProblemSolving,Problem solving,SoftSkill
+ProductionMonitoring,Production monitoring,DevOpsSkill
+ProgrammingFundamentals,Programming fundamentals,ProgrammingSkill
+PromptEngineering,Prompt engineering,GenerativeAISkill
+PySpark,PySpark programming,DataEngineeringSkill
+PythonProgramming,Python programming,ProgrammingSkill
+PyTorch,PyTorch usage,MLSkill
+R,R programming,ProgrammingSkill
+RAG,Retrieval-augmented generation,GenerativeAISkill
+React,React development,FrontendSkill
+Redis,Redis usage,DatabaseSkill
+Redshift,Amazon Redshift usage,DataEngineeringSkill
+RelationalDatabases,Relational databases,DatabaseSkill
+RESTAPIs,REST API development or integration,BackendSkill
+Retool,Retool dashboards,DataAnalysisSkill
+Sage,Sage software usage,DataAnalysisSkill
+SageMaker,Amazon SageMaker usage,CloudSkill
+Salesforce,Salesforce usage,DataAnalysisSkill
+Scripting,Scripting and automation,ProgrammingSkill
+Selenium,Selenium testing,TestingSkill
+Snowflake,Snowflake usage,DataEngineeringSkill
+Spark,Apache Spark usage,DataEngineeringSkill
+Spring,Spring Boot development,BackendSkill
+SQL,SQL querying,DatabaseSkill
+SQLServer,SQL Server usage,DatabaseSkill
+StateManagement,Application state management,MobileSkill
+Statistics,Statistics,DataAnalysisSkill
+Svelte,Svelte development,FrontendSkill
+Swift,Swift programming,ProgrammingSkill
+Tableau,Tableau reporting,DataAnalysisSkill
+TDD,Test-driven development,TestingSkill
+Teamwork,Team collaboration,SoftSkill
+TensorFlow,TensorFlow usage,MLSkill
+Terraform,Terraform usage,DevOpsSkill
+TestAutomation,Test automation,TestingSkill
+TestDesign,Test case design,TestingSkill
+TypeScript,TypeScript programming,ProgrammingSkill
+UnitTest,Unit testing,TestingSkill
+VectorDatabases,Vector databases,DatabaseSkill
+Vue,Vue.js development,FrontendSkill

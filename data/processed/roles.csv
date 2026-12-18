@@ -1,0 +1,9 @@
+role_id,role_name,field_id
+DataAnalyst,Data and BI Analyst,DataAnalytics
+BackendDeveloper,Backend Developer,SoftwareEngineering
+CloudDevOpsEngineer,Cloud and DevOps Engineer,CloudComputing
+DataEngineer,Data Engineer,DataEngineering
+MobileDeveloper,Mobile Developer,SoftwareEngineering
+QAEngineer,Software QA Engineer,SoftwareTesting
+AIMLEngineer,AI and ML Engineer,ArtificialIntelligence
+FullStackDeveloper,Full Stack Developer,SoftwareEngineering
