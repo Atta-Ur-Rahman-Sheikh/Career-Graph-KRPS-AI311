@@ -1,0 +1,29 @@
+# Local Python environments and test caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local configuration and build products
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.wrangler/
+node_modules/
+/deployment/dist/
+/sites/careergraph/
+.DS_Store
+Thumbs.db
+
+# Live runs repeat the eight local queries already saved in results/offline.
+/results/live/0[1-8]-*.json
+
+# LaTeX intermediate files
+/docs/ieee/*.aux
+/docs/ieee/*.log
+/docs/ieee/*.out
+/docs/ieee/*.synctex.gz
+/docs/ieee/main.pdf

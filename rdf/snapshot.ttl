@@ -1,0 +1,37 @@
+# Retrieved 2026-12-18 from Wikidata and DBpedia. Used only on the separate demo endpoint.
+@prefix schema: <http://schema.org/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+wd:Q251 schema:description "object-oriented programming language"@en .
+wd:Q2005 schema:description "high-level programming language"@en .
+wd:Q206904 schema:description "programming language for statistical analysis"@en .
+wd:Q15206305 schema:description "open-source software for deploying and running of containerized applications"@en .
+wd:Q28865 schema:description "general-purpose programming language"@en .
+<http://dbpedia.org/resource/Python_(programming_language)> rdfs:label "Python (programming language)"@en .
+<http://dbpedia.org/resource/JavaScript> rdfs:label "JavaScript"@en .
+<http://dbpedia.org/resource/Java_(programming_language)> rdfs:label "Java (programming language)"@en .
+<http://dbpedia.org/resource/R_(programming_language)> rdfs:label "R (programming language)"@en .
+<http://dbpedia.org/resource/Docker_(software)> rdfs:label "Docker (software)"@en .
+<http://dbpedia.org/resource/C_Sharp_(programming_language)> rdfs:label "C Sharp (programming language)"@en .
+<http://dbpedia.org/resource/PHP> rdfs:label "PHP"@en .
+<http://dbpedia.org/resource/Kotlin_(programming_language)> rdfs:label "Kotlin (programming language)"@en .
+<http://dbpedia.org/resource/TypeScript> rdfs:label "TypeScript"@en .
+<http://dbpedia.org/resource/Swift_(programming_language)> rdfs:label "Swift (programming language)"@en .
+<http://dbpedia.org/resource/Go_(programming_language)> rdfs:label "Go (programming language)"@en .
+<http://dbpedia.org/resource/Dart_(programming_language)> rdfs:label "Dart (programming language)"@en .
+<http://dbpedia.org/resource/Django_(web_framework)> rdfs:label "Django (web framework)"@en .
+<http://dbpedia.org/resource/Flask_(web_framework)> rdfs:label "Flask (web framework)"@en .
+<http://dbpedia.org/resource/TensorFlow> rdfs:label "TensorFlow"@en .
+<http://dbpedia.org/resource/PyTorch> rdfs:label "PyTorch"@en .
+<http://dbpedia.org/resource/NumPy> rdfs:label "NumPy"@en .
+<http://dbpedia.org/resource/Pandas_(software)> rdfs:label "Pandas (software)"@en .
+<http://dbpedia.org/resource/Git> rdfs:label "Git"@en .
+<http://dbpedia.org/resource/Kubernetes> rdfs:label "Kubernetes"@en .
+<http://dbpedia.org/resource/PostgreSQL> rdfs:label "PostgreSQL"@en .
+<http://dbpedia.org/resource/MySQL> rdfs:label "MySQL"@en .
+<http://dbpedia.org/resource/MongoDB> rdfs:label "MongoDB"@en .
+<http://dbpedia.org/resource/Redis> rdfs:label "Redis"@en .
+<http://dbpedia.org/resource/Microsoft_Excel> rdfs:label "Microsoft Excel"@en .
+<http://dbpedia.org/resource/Amazon_Web_Services> rdfs:label "Amazon Web Services"@en .
+<http://dbpedia.org/resource/Microsoft_Azure> rdfs:label "Microsoft Azure"@en .
+<http://dbpedia.org/resource/Google_Cloud_Platform> rdfs:label "Google Cloud Platform"@en .

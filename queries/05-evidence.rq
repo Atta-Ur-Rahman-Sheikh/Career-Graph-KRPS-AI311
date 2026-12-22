@@ -1,0 +1,11 @@
+# How do AI and ML employers describe Python?
+PREFIX cg: <https://example.org/careergraph/ontology#>
+PREFIX role: <https://example.org/careergraph/role/>
+PREFIX skill: <https://example.org/careergraph/skill/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct: <http://purl.org/dc/terms/>
+SELECT ?advert ?employer ?importance ?source WHERE {
+  ?job cg:advertisesRole role:AIMLEngineer ; rdfs:label ?advert ;
+       cg:postedBy/cg:companyName ?employer ; dct:source ?source ; cg:hasEvidence ?e .
+  ?e cg:observedSkill skill:PythonProgramming ; cg:hasImportance/rdfs:label ?importance .
+} ORDER BY ?advert

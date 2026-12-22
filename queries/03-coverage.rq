@@ -1,0 +1,11 @@
+# Which roles best match the demo profile?
+PREFIX cg: <https://example.org/careergraph/ontology#>
+PREFIX role: <https://example.org/careergraph/role/>
+PREFIX skill: <https://example.org/careergraph/skill/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?role (COUNT(DISTINCT ?match) AS ?covered) (COUNT(DISTINCT ?s) AS ?total)
+  (COUNT(DISTINCT ?match) / COUNT(DISTINCT ?s) AS ?coverage)
+WHERE {
+  ?r cg:hasCoreCandidate ?s ; rdfs:label ?role .
+  OPTIONAL { VALUES ?known { skill:PythonProgramming skill:SQL skill:Communication } ?r cg:hasCoreCandidate ?known . BIND(?known AS ?match) }
+} GROUP BY ?role ORDER BY DESC(?coverage) ?role

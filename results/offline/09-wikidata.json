@@ -1,0 +1,93 @@
+{
+  "head": {
+    "vars": [
+      "technology",
+      "item",
+      "description"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Docker",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q15206305"
+        },
+        "description": {
+          "type": "literal",
+          "value": "open-source software for deploying and running of containerized applications",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Java",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q251"
+        },
+        "description": {
+          "type": "literal",
+          "value": "object-oriented programming language",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "JavaScript",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2005"
+        },
+        "description": {
+          "type": "literal",
+          "value": "high-level programming language",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Python",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28865"
+        },
+        "description": {
+          "type": "literal",
+          "value": "general-purpose programming language",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "R",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q206904"
+        },
+        "description": {
+          "type": "literal",
+          "value": "programming language for statistical analysis",
+          "xml:lang": "en"
+        }
+      }
+    ]
+  }
+}

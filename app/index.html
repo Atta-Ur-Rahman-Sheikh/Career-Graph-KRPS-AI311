@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#161514"><meta name="description" content="Compare your skills with computing jobs in Pakistan, explore prerequisites and query the linked data.">
+<title>CareerGraph · Career match</title>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/style.css"><link rel="icon" href="/mark.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to workspace</a>
+<header class="top wrap">
+<a href="#match" class="brand"><img alt="" src="/mark.svg" width="42" height="42">CareerGraph</a>
+<nav aria-label="Workspace"><a href="#match" data-icon="layers">Career match</a><a href="#graph" data-icon="graph">Skill graph</a><a href="#queries" data-icon="code">SPARQL lab</a></nav>
+<button class="source" data-icon="pin" id="about">Pakistan <span>Dec 2026</span></button>
+</header>
+<main class="wrap" tabindex="-1" id="workspace">
+<div id="status" role="alert">Loading CareerGraph…</div>
+<section id="match" hidden aria-label="Career match">
+<aside class="panel">
+<div class="profile">
+<div class="line"><h2>Your skills <span id="count"></span></h2><button id="reset" class="subtle" data-icon="reset" title="Restore example skills and role">Reset</button></div>
+<div class="picker"><span data-icon="search"></span><input type="search" id="search" aria-label="Search skills to add" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="options" placeholder="Find a skill to add" autocomplete="off"><div role="listbox" aria-label="Available skills" id="options" hidden></div></div>
+<div class="line chips"><div id="chosen"></div><button id="clear" class="subtle">Clear all</button></div>
+</div>
+<div class="rank">
+<div class="line"><h2>Role rankings</h2><span class="muted">Coverage</span></div>
+<div id="scores"></div>
+<select id="mobile-role" aria-label="Compare roles"></select>
+</div>
+</aside>
+<article class="panel" aria-label="Role details">
+<div id="summary"></div>
+<div class="tabs" role="group" aria-label="Role view"><button data-view="gap">Skill gaps</button><button data-view="plan">Learning plan</button><button data-view="jobs">Job evidence</button></div>
+<div id="details"></div>
+</article>
+</section>
+<section id="graph" class="panel" hidden aria-label="Skill graph">
+<div class="hero"><div><h1>Skill graph</h1><p>Follow the prerequisites for a target skill.</p></div><label>Target skill<select id="route"></select></label></div>
+<div id="diagram"></div>
+<div class="key"><span>Recorded</span><span>To learn</span><span>Target</span></div>
+<div class="line subhead"><h2>Why this order?</h2><a href="#match" class="subtle" data-icon="layers">Career match</a></div><div id="reasons"></div>
+</section>
+<section id="queries" class="panel" hidden aria-label="SPARQL lab">
+<div class="hero"><div><h1>SPARQL lab</h1><p><a href="/sparql">Read-only endpoint</a> <span id="engine"></span></p></div><a class="subtle" data-icon="download" href="/graph.ttl" download="careergraph.ttl">Download Turtle</a></div>
+<div class="lab"><select id="preset" aria-label="Example queries"></select>
+<div class="codebox"><pre id="gutter" aria-hidden="true"></pre><textarea id="editor" aria-label="SPARQL editor" rows="10" wrap="off" autocapitalize="off" spellcheck="false"></textarea></div>
+<div class="line controls"><button class="subtle" id="restore" data-icon="reset">Restore query</button>
+<label id="snapshot"><input type="checkbox" checked id="offline"> Saved snapshot</label>
+<button class="primary" id="execute" data-icon="play">Run query</button></div>
+<p id="source-note" hidden></p><div id="result" aria-live="polite"></div></div>
+</section></main>
+<footer class="wrap line"><span id="sample"></span><button id="info" data-icon="info" class="subtle">How coverage works</button></footer>
+<dialog id="guide" aria-labelledby="guide-title"><div class="line"><h2 id="guide-title">How coverage works</h2><button id="close" aria-label="Close" data-icon="x"></button></div>
+<p>A core skill is required in at least half of a role’s ads. Coverage is the share of those core skills you’ve selected.</p>
+<p>For example, 3 of 8 core skills gives 37.5% coverage, rounded to 38%. You can open a skill to check the ads behind it.</p>
+<h3>Pakistan · 18 December 2026</h3><p>This sample covers 44 ads from 13 employers in Lahore, Karachi and Islamabad. Coverage does not predict hiring chances or national demand.</p>
+<a href="/graph.ttl" download="careergraph.ttl" class="subtle" data-icon="download">Download graph</a></dialog>
+<script src="/app.js"></script></body></html>

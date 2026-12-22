@@ -1,0 +1,3101 @@
+{
+  "head": {
+    "vars": [
+      "field",
+      "skill",
+      "ads"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Python programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "AI agent development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Model evaluation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Applied machine learning"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Communication"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Large language model integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Prompt engineering"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "SQL querying"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "API development or integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Model deployment"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon Web Services usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data manipulation with pandas"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data visualization"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Docker usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Production monitoring"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Statistics"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Vector databases"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "A/B testing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "AI-assisted coding"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "AWS Glue usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon Athena usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon Bedrock usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon Redshift usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon SageMaker usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Continuous integration and delivery"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data modeling"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data quality and validation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data warehousing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Debugging"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Deep learning"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Django development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "ETL and ELT development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Feature engineering"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Flask development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Google Cloud usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Natural language processing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "NoSQL databases"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Numerical computing with NumPy"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Pipeline development and operation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "REST API development or integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Retrieval-augmented generation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Containerization"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Continuous integration and delivery"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Communication"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Infrastructure as code"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Production monitoring"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Scripting and automation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon Web Services usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Cloud security"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Docker usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Linux administration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Networking fundamentals"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Kubernetes operations"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": ".NET development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "AI-assisted coding"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "API development or integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Agile development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Incident response"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Microservices development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Microsoft Azure usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Python programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Redis usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "SQL querying"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Team collaboration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Version control with Git"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data analysis"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "SQL querying"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Dashboard development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Communication"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data warehousing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Problem solving"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Python programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "API development or integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "DAX calculations"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data modeling"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "ETL and ELT development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Microsoft Fabric usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Pipeline development and operation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Power BI reporting"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "REST API development or integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data quality and validation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data visualization"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Google Analytics 4 usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Looker reporting"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Sage software usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Salesforce usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Tableau reporting"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "API development or integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Communication"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "SQL querying"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "ETL and ELT development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Problem solving"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data modeling"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Python programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "AWS Glue usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon Athena usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon Web Services usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Continuous integration and delivery"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data warehousing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Pipeline development and operation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Prompt engineering"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "REST API development or integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Version control with Git"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": ".NET development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "AI agent development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "AI-assisted coding"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Agile development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon Redshift usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Angular development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Azure Data Factory usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Azure DevOps usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Azure SQL usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "C# programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Infrastructure as code"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Microsoft Fabric usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Model Context Protocol integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Object-oriented design and programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "PostgreSQL usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Production monitoring"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "PySpark programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Team collaboration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Communication"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "API development or integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Problem solving"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Programming fundamentals"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": ".NET development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "C# programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Cross-platform mobile development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Python programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "React development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Team collaboration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Application state management"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "CSS styling"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Continuous integration and delivery"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Data structures and algorithms"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Debugging"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "HTML markup"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Object-oriented design and programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "REST API development or integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "TypeScript programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Version control with Git"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "AI-assisted coding"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Dart programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Database integration and management"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Docker usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Flask development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Flutter development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Integration testing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "NoSQL databases"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Relational databases"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Unit testing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "AI agent development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Agile development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Amazon Web Services usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Angular development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Compose Multiplatform development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Containerization"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Django development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "FastAPI development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Firebase integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "JavaScript programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Kotlin programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Large language model integration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Microservices development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Microsoft Azure usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Mobile application security"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Next.js development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Node.js development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "PHP programming"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "PostgreSQL usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Postman usage"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "SQL querying"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Software design patterns"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Test automation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Test-driven development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Communication"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Test automation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "API testing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Continuous integration and delivery"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Mobile application testing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Problem solving"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Agile development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Manual testing"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Team collaboration"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Test case design"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Behavior-driven development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Debugging"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Issue tracking with Jira"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Jenkins automation"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Programming fundamentals"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "SQL querying"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Test-driven development"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "skill": {
+          "type": "literal",
+          "value": "Version control with Git"
+        },
+        "ads": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

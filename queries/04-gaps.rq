@@ -1,0 +1,10 @@
+# Which AI and ML candidate skills are absent from the demo profile?
+PREFIX cg: <https://example.org/careergraph/ontology#>
+PREFIX role: <https://example.org/careergraph/role/>
+PREFIX skill: <https://example.org/careergraph/skill/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?skill WHERE {
+  role:AIMLEngineer cg:hasCoreCandidate ?s .
+  ?s cg:skillName ?skill .
+  FILTER NOT EXISTS { VALUES ?known { skill:PythonProgramming skill:SQL skill:Communication } FILTER(?known = ?s) }
+} ORDER BY ?skill

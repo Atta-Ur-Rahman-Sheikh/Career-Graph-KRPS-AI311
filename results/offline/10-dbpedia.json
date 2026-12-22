@@ -1,0 +1,205 @@
+{
+  "head": {
+    "vars": [
+      "technology",
+      "item",
+      "label"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "technology": {
+          "type": "literal",
+          "value": "AWS",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Amazon_Web_Services"
+        },
+        "label": {
+          "type": "literal",
+          "value": "Amazon Web Services",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Azure",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Microsoft_Azure"
+        },
+        "label": {
+          "type": "literal",
+          "value": "Microsoft Azure",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Django",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Django_(web_framework)"
+        },
+        "label": {
+          "type": "literal",
+          "value": "Django (web framework)",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Docker",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Docker_(software)"
+        },
+        "label": {
+          "type": "literal",
+          "value": "Docker (software)",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Flask",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Flask_(web_framework)"
+        },
+        "label": {
+          "type": "literal",
+          "value": "Flask (web framework)",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Google Cloud",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Google_Cloud_Platform"
+        },
+        "label": {
+          "type": "literal",
+          "value": "Google Cloud Platform",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "NumPy",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/NumPy"
+        },
+        "label": {
+          "type": "literal",
+          "value": "NumPy",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Pandas",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Pandas_(software)"
+        },
+        "label": {
+          "type": "literal",
+          "value": "Pandas (software)",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "PyTorch",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/PyTorch"
+        },
+        "label": {
+          "type": "literal",
+          "value": "PyTorch",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Python",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Python_(programming_language)"
+        },
+        "label": {
+          "type": "literal",
+          "value": "Python (programming language)",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "Redis",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/Redis"
+        },
+        "label": {
+          "type": "literal",
+          "value": "Redis",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "technology": {
+          "type": "literal",
+          "value": "TensorFlow",
+          "xml:lang": "en"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/TensorFlow"
+        },
+        "label": {
+          "type": "literal",
+          "value": "TensorFlow",
+          "xml:lang": "en"
+        }
+      }
+    ]
+  }
+}

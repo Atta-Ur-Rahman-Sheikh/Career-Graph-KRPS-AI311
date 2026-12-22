@@ -1,0 +1,41 @@
+{
+  "head": {
+    "vars": [
+      "skill"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "skill": {
+          "type": "literal",
+          "value": "AI agent development"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Applied machine learning"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Large language model integration"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Model evaluation"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Prompt engineering"
+        }
+      }
+    ]
+  }
+}

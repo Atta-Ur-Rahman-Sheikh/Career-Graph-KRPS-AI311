@@ -1,0 +1,9 @@
+{
+  "name": "careergraph-worker",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "esbuild": "0.25.12",
+    "sparqljs": "3.7.3"
+  }
+}

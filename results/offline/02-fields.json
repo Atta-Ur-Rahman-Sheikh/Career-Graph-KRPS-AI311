@@ -1,0 +1,108 @@
+{
+  "head": {
+    "vars": [
+      "field",
+      "role"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "field": {
+          "type": "literal",
+          "value": "Artificial Intelligence",
+          "xml:lang": "en"
+        },
+        "role": {
+          "type": "literal",
+          "value": "AI and ML Engineer",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Cloud Computing",
+          "xml:lang": "en"
+        },
+        "role": {
+          "type": "literal",
+          "value": "Cloud and DevOps Engineer",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Analytics",
+          "xml:lang": "en"
+        },
+        "role": {
+          "type": "literal",
+          "value": "Data and BI Analyst",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Data Engineering",
+          "xml:lang": "en"
+        },
+        "role": {
+          "type": "literal",
+          "value": "Data Engineer",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "role": {
+          "type": "literal",
+          "value": "Backend Developer",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "role": {
+          "type": "literal",
+          "value": "Full Stack Developer",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Engineering",
+          "xml:lang": "en"
+        },
+        "role": {
+          "type": "literal",
+          "value": "Mobile Developer",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "field": {
+          "type": "literal",
+          "value": "Software Testing",
+          "xml:lang": "en"
+        },
+        "role": {
+          "type": "literal",
+          "value": "Software QA Engineer",
+          "xml:lang": "en"
+        }
+      }
+    ]
+  }
+}

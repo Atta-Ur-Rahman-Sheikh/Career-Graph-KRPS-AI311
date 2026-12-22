@@ -1,0 +1,17 @@
+# Which Wikidata descriptions enrich the technologies used in our postings?
+PREFIX cg: <https://example.org/careergraph/ontology#>
+PREFIX role: <https://example.org/careergraph/role/>
+PREFIX skill: <https://example.org/careergraph/skill/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX schema: <http://schema.org/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?technology ?item ?description WHERE {
+  ?ad cg:mentionsSkill/cg:usesTechnology ?tech .
+  ?tech owl:sameAs ?item ; rdfs:label ?technology .
+  SERVICE <https://query.wikidata.org/sparql> {
+    VALUES ?item { wd:Q28865 wd:Q251 wd:Q206904 wd:Q2005 wd:Q15206305 }
+    ?item schema:description ?description .
+    FILTER(LANG(?description)="en")
+  }
+} ORDER BY ?technology

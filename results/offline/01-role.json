@@ -1,0 +1,65 @@
+{
+  "head": {
+    "vars": [
+      "skill",
+      "technology"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "skill": {
+          "type": "literal",
+          "value": "AI agent development"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Applied machine learning"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Communication"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Large language model integration"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Model evaluation"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Prompt engineering"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "Python programming"
+        },
+        "technology": {
+          "type": "literal",
+          "value": "Python",
+          "xml:lang": "en"
+        }
+      },
+      {
+        "skill": {
+          "type": "literal",
+          "value": "SQL querying"
+        }
+      }
+    ]
+  }
+}

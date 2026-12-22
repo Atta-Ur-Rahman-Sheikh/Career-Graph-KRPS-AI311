@@ -1,0 +1,10 @@
+# What must precede model evaluation along the selected route?
+PREFIX cg: <https://example.org/careergraph/ontology#>
+PREFIX role: <https://example.org/careergraph/role/>
+PREFIX skill: <https://example.org/careergraph/skill/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?learnFirst ?then ?reason WHERE {
+  skill:ModelEvaluation cg:directPrerequisite* ?target .
+  ?advice cg:learningTarget ?target ; cg:priorSkill/cg:skillName ?learnFirst ; cg:rationale ?reason .
+  ?target cg:skillName ?then .
+} ORDER BY ?then ?learnFirst

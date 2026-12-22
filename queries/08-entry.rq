@@ -1,0 +1,15 @@
+# Which tracks have entry postings and at most three unrecorded candidate skills?
+PREFIX cg: <https://example.org/careergraph/ontology#>
+PREFIX role: <https://example.org/careergraph/role/>
+PREFIX skill: <https://example.org/careergraph/skill/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# Here the demo profile also includes OOP, problem solving and programming fundamentals.
+SELECT ?role (COUNT(DISTINCT ?missing) AS ?gaps) WHERE {
+  ?job cg:advertisesRole ?r ; cg:hasExperienceLevel cg:Entry .
+  ?r rdfs:label ?role ; cg:hasCoreCandidate ?any .
+  OPTIONAL {
+    ?r cg:hasCoreCandidate ?missing .
+    FILTER(?missing NOT IN (skill:PythonProgramming, skill:SQL, skill:Communication,
+      skill:ObjectOrientedProgramming, skill:ProblemSolving, skill:ProgrammingFundamentals))
+  }
+} GROUP BY ?role HAVING(COUNT(DISTINCT ?missing) <= 3) ORDER BY ?role

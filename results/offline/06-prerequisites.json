@@ -1,0 +1,55 @@
+{
+  "head": {
+    "vars": [
+      "learnFirst",
+      "then",
+      "reason"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "learnFirst": {
+          "type": "literal",
+          "value": "Python programming"
+        },
+        "then": {
+          "type": "literal",
+          "value": "Applied machine learning"
+        },
+        "reason": {
+          "type": "literal",
+          "value": "The practical ML route uses Python exercises."
+        }
+      },
+      {
+        "learnFirst": {
+          "type": "literal",
+          "value": "Statistics"
+        },
+        "then": {
+          "type": "literal",
+          "value": "Applied machine learning"
+        },
+        "reason": {
+          "type": "literal",
+          "value": "Use probability and statistics to interpret predictions."
+        }
+      },
+      {
+        "learnFirst": {
+          "type": "literal",
+          "value": "Applied machine learning"
+        },
+        "then": {
+          "type": "literal",
+          "value": "Model evaluation"
+        },
+        "reason": {
+          "type": "literal",
+          "value": "Understand predictions and targets before scoring a model."
+        }
+      }
+    ]
+  }
+}

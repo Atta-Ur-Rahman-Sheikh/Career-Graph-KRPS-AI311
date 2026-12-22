@@ -12,7 +12,7 @@ The annotated file is a teaching subset. Its role statistics have the same denom
 
 ## Five-minute reasoning demonstration
 
-1. Open the annotated file. Select HermiT in the Reasoner menu, then start the reasoner. Allow classification to finish. Use the inferred hierarchy or the DL Query tab for the following checks. If you use DL Query, request instances. The expressions below use short IRI names. With the label renderer, choose the matching labels using autocomplete.
+1. Open the annotated file. Select HermiT in the Reasoner menu, then start the reasoner. Allow classification to finish. Use the inferred hierarchy or the DL Query tab for the following checks. If you use DL Query, request instances. The expressions below use short IRI names. With the default Protégé 5.6.9 renderer the tested prerequisite query is `cg:hasPrerequisite value Statistics`. With the label renderer, choose the matching labels using autocomplete.
 2. Find Full Stack Developer. Its asserted type is JobRole. The role has React and API integration among its candidate skills. The reasoner infers FullStackRole because the candidates include both a FrontendSkill and a BackendSkill.
 3. Find Communication. SoftSkill is disjoint with TechnicalSkill. The complement definition makes Communication a NonTechnicalSkill. An unclassified skill would remain unknown.
 4. Find job PK033. Python is an Option there. Compare PK024, which explicitly requires it. Inspect the two SkillEvidence nodes. Both jobs mention Python, while only one has the requiresSkill relationship to Python programming.
@@ -24,7 +24,7 @@ The annotated file is a teaching subset. Its role statistics have the same denom
 | `MLRole and MultiSkillRole` | AIMLEngineer |
 | `EntryLevelPosting` | PK010 and PK043 in the annotated file |
 | `NonTechnicalSkill` | Communication |
-| `hasPrerequisite value Statistics` | ModelEvaluation and MachineLearning |
+| `hasPrerequisite value Statistics` | MachineLearning, ModelEvaluation and ModelTraining |
 | `CoreSummary` | AIMLEngineer-PythonProgramming |
 
 The full version also infers DataRole and DataOrMLRole for DataEngineer. The Python checker exercises a contradiction by assigning Skill to the Python language in memory. HermiT rejects it because Skill and Technology are disjoint. The files remain consistent.
@@ -100,3 +100,9 @@ python -m venv .venv
 Use `--no-reasoner` on the checker to run only the RDF and CSV tests. Generation replaces all three OWL files. Preserve manual Protégé changes in a separate copy or implement them in the builder. The curated examples and notes correspond to the December 2026 sample and should be reviewed if source data changes.
 
 For the rest of the course project, document your own Protégé views, publish the graph through a SPARQL endpoint and run the competency questions locally and through federation. The OWL files do not deploy a service.
+
+## Integrity constraints and optional rule
+
+Run `python scripts/validate_graph.py` after installing the ontology requirements. It compares the asserted Turtle export to the populated OWL plus external links, accounting for blank node identifiers, plain string syntax and numeric representations. It also checks posting metadata, observation ownership, summaries, prerequisite advice and cycles against shapes.ttl. These constraints apply to recorded values.
+
+Run `python scripts/apply_rule.py` for the optional SHACL-AF example. A student with a recorded skill that appears in a role’s candidate set receives a demo:partialMatch assertion. The script checks the result against set intersection and repeats with an empty profile. It never saves those assertions to the OWL files.

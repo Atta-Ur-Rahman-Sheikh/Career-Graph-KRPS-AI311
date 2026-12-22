@@ -1,0 +1,43 @@
+# Which DBpedia labels describe technologies in AI and ML postings?
+PREFIX cg: <https://example.org/careergraph/ontology#>
+PREFIX role: <https://example.org/careergraph/role/>
+PREFIX skill: <https://example.org/careergraph/skill/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+SELECT DISTINCT ?technology ?item ?label WHERE {
+  ?ad cg:advertisesRole role:AIMLEngineer ; cg:mentionsSkill/cg:usesTechnology ?tech .
+  ?tech owl:sameAs ?item ; rdfs:label ?technology .
+  SERVICE <https://dbpedia.org/sparql> {
+    VALUES ?item {
+      <http://dbpedia.org/resource/Python_(programming_language)>
+      <http://dbpedia.org/resource/JavaScript>
+      <http://dbpedia.org/resource/Java_(programming_language)>
+      <http://dbpedia.org/resource/R_(programming_language)>
+      <http://dbpedia.org/resource/Docker_(software)>
+      <http://dbpedia.org/resource/C_Sharp_(programming_language)>
+      <http://dbpedia.org/resource/PHP>
+      <http://dbpedia.org/resource/Kotlin_(programming_language)>
+      <http://dbpedia.org/resource/TypeScript>
+      <http://dbpedia.org/resource/Swift_(programming_language)>
+      <http://dbpedia.org/resource/Go_(programming_language)>
+      <http://dbpedia.org/resource/Dart_(programming_language)>
+      <http://dbpedia.org/resource/Django_(web_framework)>
+      <http://dbpedia.org/resource/Flask_(web_framework)>
+      <http://dbpedia.org/resource/TensorFlow>
+      <http://dbpedia.org/resource/PyTorch>
+      <http://dbpedia.org/resource/NumPy>
+      <http://dbpedia.org/resource/Pandas_(software)>
+      <http://dbpedia.org/resource/Git>
+      <http://dbpedia.org/resource/Kubernetes>
+      <http://dbpedia.org/resource/PostgreSQL>
+      <http://dbpedia.org/resource/MySQL>
+      <http://dbpedia.org/resource/MongoDB>
+      <http://dbpedia.org/resource/Redis>
+      <http://dbpedia.org/resource/Microsoft_Excel>
+      <http://dbpedia.org/resource/Amazon_Web_Services>
+      <http://dbpedia.org/resource/Microsoft_Azure>
+      <http://dbpedia.org/resource/Google_Cloud_Platform>
+    }
+    ?item rdfs:label ?label . FILTER(LANG(?label)="en")
+  }
+} ORDER BY ?technology

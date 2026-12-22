@@ -1,0 +1,20 @@
+careergraph.owl: 462 triples. Local classes, object properties, datatype properties: [48, 25, 18]
+  HermiT consistent. No unsatisfiable named classes.
+careergraph_populated.owl: 12228 triples. Local classes, object properties, datatype properties: [48, 25, 18]
+  HermiT consistent. No unsatisfiable named classes.
+  role/FullStackDeveloper inferred as FullStackRole, MultiSkillRole
+  role/AIMLEngineer inferred as MLRole, DataOrMLRole, MultiSkillRole
+  skill/Communication inferred as NonTechnicalSkill
+  posting/PK043 inferred as EntryLevelPosting, TechnicalPosting
+  summary/AIMLEngineer-PythonProgramming inferred as CoreSummary
+  role/DataEngineer inferred as DataRole, DataOrMLRole
+annotated_individuals.owl: 2109 triples. Local classes, object properties, datatype properties: [48, 25, 18]
+  13 individuals with explanatory comments.
+  HermiT consistent. No unsatisfiable named classes.
+  role/FullStackDeveloper inferred as FullStackRole, MultiSkillRole
+  role/AIMLEngineer inferred as MLRole, DataOrMLRole, MultiSkillRole
+  skill/Communication inferred as NonTechnicalSkill
+  posting/PK043 inferred as EntryLevelPosting, TechnicalPosting
+  summary/AIMLEngineer-PythonProgramming inferred as CoreSummary
+  Model evaluation indirectly depends on statistics.
+  Negative control passed. HermiT rejected a technology typed as a skill.

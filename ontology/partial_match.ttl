@@ -1,0 +1,19 @@
+@prefix cg: <https://example.org/careergraph/ontology#> .
+@prefix demo: <https://example.org/careergraph/demo#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+# Deliberately separate from the asserted ontology and the production endpoint.
+demo:PartialMatchRule a sh:NodeShape ;
+  sh:targetClass cg:Student ;
+  sh:rule [
+    a sh:SPARQLRule ;
+    sh:construct """
+      PREFIX cg: <https://example.org/careergraph/ontology#>
+      PREFIX demo: <https://example.org/careergraph/demo#>
+      CONSTRUCT { $this demo:partialMatch ?role }
+      WHERE {
+        $this cg:hasSkill ?skill .
+        ?role a cg:JobRole ; cg:hasCoreCandidate ?skill .
+      }
+    """
+  ] .

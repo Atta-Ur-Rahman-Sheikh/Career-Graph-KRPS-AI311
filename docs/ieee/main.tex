@@ -1,0 +1,308 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{array}
+\usepackage{amsmath,amssymb,graphicx,cite,url}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\usepackage{balance}
+\definecolor{tealink}{HTML}{71331D}
+\definecolor{soft}{HTML}{FFF1E7}
+\graphicspath{{./}{../screenshots/protege/}{../figures/}}
+\newcommand{\capview}[6]{\includegraphics[viewport=#1 #2 #3 #4,clip,width=#5]{#6}}
+
+\title{CareerGraph: Explainable Career Guidance from\\Computing Job Advertisements in Pakistan}
+\author{\IEEEauthorblockN{Atta Ur Rahman (2024122), Hassan Sarfaraz (2024401), and Affan Zarrar (2024334)}
+\IEEEauthorblockA{\textit{BS Artificial Intelligence, Section A, Ghulam Ishaq Khan Institute of Engineering Sciences and Technology}\\
+Topi, Pakistan\\
+AI311 Knowledge Representation and Problem Solving, Fall 2026 \quad Instructor: Engr. Aneeqa Ramzan}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Job advertisements often name several interchangeable technologies. Treating every mention as a requirement can exaggerate a student's skill gaps. CareerGraph preserves the distinction between a requirement and an alternative in a knowledge graph of 44 computing advertisements from 13 employers in Pakistan. We encode 659 observations concerning 148 skills and derive role profiles from the frequency of explicit requirements. All seven advertisements in the artificial intelligence and machine learning track mention Python, but only six require it. For a student reporting Python, SQL and communication, two data careers tie at three of seven core skills. The machine learning track has five unrecorded skills and a six-step learning plan. We evaluate the graph with automated reasoning, constraint checks and ten competency queries, including two external joins. The results describe the selected advertisements and permit inspection of the evidence behind each recommendation.
+\end{abstract}
+\begin{IEEEkeywords}
+knowledge graphs, career guidance, ontology engineering, semantic Web, SPARQL
+\end{IEEEkeywords}
+
+\section{Introduction}
+A student who knows Python, SQL and communication wants to choose between data engineering and machine learning. A search for Python returns advertisements for both. The search leaves two questions open. Which employers explicitly require the language? Which additional skills would the student need to study first?
+
+Consider two advertisements from Pakistan. Game District's Senior ML Engineer position lists Python as a requirement~\cite{game}. The AI Automation Engineer position at 10Pearls accepts alternatives~\cite{pearls}. A single edge from a job title to Python erases this distinction. It also hides whether the claim came from one vacancy or from several employers.
+
+CareerGraph separates individual observations from role summaries. A student can inspect the advertisements behind a skill, compare tracks under a stated threshold and follow prerequisite links to plan a sequence of study. We use the Web Ontology Language (OWL) to infer classifications~\cite{owl} and SPARQL to aggregate finite sets of observations~\cite{sparql}. This separation matters when the student has supplied an incomplete profile. A skill missing from the profile remains an open question about the student.
+
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+ c/.style={draw=tealink,line width=.6pt,fill=soft,minimum height=7mm,minimum width=23mm,align=center,font=\sffamily\small},
+ e/.style={c,fill=white,dashed},
+ a/.style={-{Stealth[length=2mm]},draw=tealink,semithick},
+ tag/.style={font=\sffamily\footnotesize,fill=white,inner sep=1.5pt,align=center}]
+\node[c] (job) at (0,0) {JobPosting\\[-1pt]\scriptsize$\sqsubseteq$ schema:JobPosting};
+\node[c] (ev) at (5,0) {SkillEvidence};
+\node[c] (skill) at (10,0) {Skill\\[-1pt]\scriptsize$\sqsubseteq$ skos:Concept};
+\node[c] (tech) at (15,0) {Technology\\[-1pt]\scriptsize Python};
+\node[c] (org) at (0,1.65) {Company\\[-1pt]\scriptsize$\sqsubseteq$ schema:Organization};
+\node[c] (imp) at (5,1.65) {Importance};
+\node[c] (role) at (0,-1.8) {JobRole\\[-1pt]\scriptsize Full Stack Developer};
+\node[e] (esco) at (5,-1.8) {ESCO\\[-1pt]\scriptsize software developer};
+\node[e] (wd) at (15,1.65) {Wikidata\\[-1pt]\scriptsize Q28865};
+\node[e] (db) at (15,-1.8) {DBpedia\\[-1pt]\scriptsize Python (language)};
+\node[e] (src) at (10,1.65) {Source URL};
+\draw[a] (job)--node[tag]{hasEvidence}(ev);
+\draw[a] (ev)--node[tag]{observedSkill}(skill);
+\draw[a] (skill)--node[tag]{usesTechnology}(tech);
+\draw[a] (job)--node[tag,right]{postedBy}(org);
+\draw[a] (ev)--node[tag,right]{hasImportance}(imp);
+\draw[a] (job)--node[tag,right]{advertisesRole}(role);
+\draw[a] (role)--node[tag]{skos:broadMatch}(esco);
+\draw[a] (tech)--node[tag,left]{owl:sameAs}(wd);
+\draw[a] (tech)--node[tag,left]{owl:sameAs}(db);
+\draw[a] (role.south) -- ++(0,-.48) -| (skill.south) node[tag,pos=.79,left]{hasCoreCandidate};
+\draw[a] (job.north west) -- ++(-.27,.27) |- (0,2.56) -- node[tag]{dcterms:source} (10,2.56) -- (src);
+\end{tikzpicture}
+\caption{Core classes and predicates in CareerGraph. Solid boxes show local classes with selected superclasses or example individuals. Dashed boxes identify external resources. The Python technology and the ability to program in Python occupy separate nodes.}
+\label{model}
+\end{figure*}
+
+\section{Data and Scope}
+\subsection{Collection and provenance}
+On 18 December 2026 we assembled a purposive sample of public employer and recruitment pages. An advertisement qualified if it identified Pakistan or a Pakistani city, gave a readable job title and described the skills involved. The sample covers Islamabad, Karachi and Lahore, including remote work associated with those cities. We retained one primary track per advertisement and represented additional locations in a separate table. Counts use distinct posting identifiers so that a second location cannot inflate demand. The exclusion log records two duplicate listings.
+
+The source material consists of employer pages and non-RDF tables. We searched for linked datasets combining Pakistani computing vacancies, skill evidence and the three cities. The search log in the data directory records the terms and the alternative datasets considered. We found no matching RDF release of this curated collection. That finding is limited to the recorded search. Each row retains its source URL, collection date and normalized fields. The original page may change or disappear.
+
+\begin{table}[t]
+\caption{Distribution of the 44 Advertisements by Primary Track}
+\label{tracks}
+\centering
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lr|lr@{}}
+\hline
+Track & Ads & Track & Ads\\ \hline
+AI and ML Engineer & 7 & Backend Developer & 5\\
+Data and BI Analyst & 6 & Cloud and DevOps Engineer & 5\\
+Data Engineer & 6 & Software QA Engineer & 5\\
+Full Stack Developer & 6 & Mobile Developer & 4\\ \hline
+\end{tabular*}
+\end{table}
+
+\subsection{Annotation}
+Table~\ref{tracks} shows the eight tracks, which span six computing fields. We normalized skill names before assigning one importance label per posting--skill pair. AI-assisted annotation produced 421 \emph{Required}, 76 \emph{Preferred}, 108 \emph{Option} and 54 \emph{Mentioned} observations. A preferred skill is desirable. An option is one acceptable choice among alternatives. A mention can describe the team's environment without asking candidates to demonstrate that skill.
+
+A posting can require programming experience while accepting several languages. Recording the general requirement and each alternative separately lets the application answer both kinds of question. Only the 421 required observations contribute to the numerator of a role's skill frequency. All 659 observations remain available for inspection.
+
+\section{Conceptual Model and OWL Design}
+\subsection{Representing claims}
+The competency questions in Table~\ref{queries} determined which relationships the graph must retain. For example, finding the jobs that require Python needs both a posting and a skill. Explaining why another posting merely lists Python as an option also needs a label attached to that particular observation.
+
+Fig.~\ref{model} shows how the \emph{SkillEvidence} class connects these facts. A posting points to its evidence with \texttt{hasEvidence}. Each evidence individual identifies a skill and an importance level. The property \texttt{mentionsSkill} provides a shortcut for all observations. The generator adds \texttt{requiresSkill} only for a required observation. For each role and skill, a separate \emph{RoleSkillSummary} stores counts across postings. This design preserves the source claim when a different frequency threshold changes the role profile.
+
+\subsection{Vocabulary reuse and identity}
+Local classes specialize Schema.org job postings, organizations and cities~\cite{schema}. Skills, roles and computing fields specialize SKOS concepts~\cite{skos}. We retain the source of each posting with \texttt{dcterms:source}. The schema namespace ends in \texttt{ontology\#} under \url{https://example.org/careergraph/}. Entity paths such as \texttt{posting/PK024} and \texttt{skill/PythonProgramming} separate stable identifiers from display labels. This demonstration namespace is distinct from the deployed query service.
+
+The graph carries 36 external links. Five Wikidata and 28 DBpedia links identify technologies using \texttt{owl:sameAs}. We link the Python language to Wikidata item Q28865, while the ability to program in Python points to the language through \texttt{usesTechnology}. Three roles have a \texttt{skos:broadMatch} to a broader ESCO occupation. Identity would be too strong for a specialized role such as Full Stack Developer and the general occupation of software developer.
+
+\subsection{Axioms and their consequences}
+The local vocabulary contains 48 classes, 25 object properties and 18 datatype properties. The ranges of \texttt{advertisesRole}, \texttt{postedBy} and \texttt{observedSkill} are JobRole, Company and Skill, respectively. A functional experience property permits at most one distinct experience level per posting. The inverse-functional \texttt{hasEvidence} prevents a single observation from belonging to two distinct postings. Under OWL semantics a functional property can entail equality, so we also check identifiers before conversion.
+
+The populated ontologies enumerate the four importance values. A FullStackRole is a JobRole with at least one frontend and one backend core candidate. MultiSkillRole requires at least three distinct core skills. The ontology states the necessary inequalities because different names alone do not establish different individuals in OWL. DataOrMLRole uses a union of DataRole and MLRole. NonTechnicalSkill intersects Skill with the complement of TechnicalSkill. Disjointness of soft and technical skills supports the classification of communication. A missing technical label alone would provide insufficient evidence.
+
+TechnicalOnlyPosting combines the existence of a technical requirement with a universal restriction on required skills. The restriction illustrates the open-world assumption. A reasoner cannot establish that every requirement is technical merely by inspecting a finite set of positive assertions.
+
+\section{Graph Construction and Validation}
+\subsection{Turning rows into RDF triples}
+We began with the posting identifier, the employer and the original URL. The company and role dictionaries resolve repeated names. A separate location table permits several cities per posting. The skill dictionary supplies a stable key, a display name and a category. In the observations table, the pair of posting and skill keys identifies one claim. These joins preserve the unit of analysis when two advertisements use slightly different names for the same tool.
+
+For example, PK024 and PK033 both join to the skill identifier \texttt{PythonProgramming}. The generator mints an evidence identifier from the two keys, so each posting can retain its own importance value. The following excerpt shows the RDFLib operations for a single observation. The conditional edge is what permits the two advertisements to have different effects on a role summary.
+
+\noindent\begin{minipage}{\columnwidth}\footnotesize
+\begin{verbatim}
+g.add((job, CG.hasEvidence, evidence))
+g.add((evidence, CG.observedSkill, skill))
+g.add((evidence, CG.hasImportance,
+       CG[importance]))
+g.add((job, CG.mentionsSkill, skill))
+if importance == "Required":
+    g.add((job, CG.requiresSkill, skill))
+\end{verbatim}
+\end{minipage}
+
+\subsection{Checking the conversion}
+The Python pipeline checks keys, duplicate URLs, experience intervals, importance labels and prerequisite cycles. It then recomputes all 321 role--skill summaries from the observations. RDFLib creates class declarations, typed literals, object assertions and source links. A separate check compares the exported Turtle graph with its source after normalizing blank nodes and literal representations.
+
+The schema contains 462 triples. The populated RDF/XML ontology has 1,298 explicitly declared named individuals and 12,228 triples. Adding 28 DBpedia links produces 12,256 triples in the published Turtle graph. A third OWL file isolates four advertisements (PK010, PK024, PK033 and PK043) with 13 commented individuals and a fictional student. Its role summaries retain the full sample denominators. The three files are independent entry points.
+
+
+\begin{figure}[t]
+\centering
+\capview{433}{300}{1109}{425}{.98\columnwidth}{01-definition.jpeg}\\[4pt]
+\capview{432}{285}{779}{427}{.486\columnwidth}{06-asserted.jpeg}\hfill
+\capview{432}{285}{779}{427}{.486\columnwidth}{07-inferred.jpeg}
+\caption{Prot\'eg\'e Desktop 5.6.9. The class definition (top) accounts for the change from asserted types (lower left) to inferred types (lower right) for Full Stack Developer. Yellow rows mark the two classifications inferred by HermiT.}
+\label{inference}
+\end{figure}
+
+\subsection{Classification in Prot\'eg\'e and Python}
+Opening the populated file in Prot\'eg\'e and selecting Full Stack Developer initially shows JobRole. Its core candidates include React and API integration. They satisfy the frontend and backend restrictions, respectively. HermiT consequently infers FullStackRole and MultiSkillRole (Fig.~\ref{inference}). The latter inference depends on at least three distinct candidates in the full list.
+
+The desktop metrics in Fig.~\ref{verify} report 53 classes, a larger number than the local vocabulary count. The local count excludes vocabulary outside the project namespace, including four external classes and the SKOS mapping property. The desktop view also reports 1,304 individuals, compared with 1,298 explicit declarations in the file. Prot\'eg\'e counts OWL axioms, while the store counts RDF triples. An OWL restriction can require several triples.
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[c]{.56\columnwidth}
+\capview{720}{444}{1090}{662}{\linewidth}{03-metrics.jpeg}
+\end{minipage}\hfill
+\begin{minipage}[c]{.42\columnwidth}
+\capview{347}{576}{600}{665}{\linewidth}{08-prerequisites.jpeg}\\[3pt]
+\capview{352}{318}{605}{422}{\linewidth}{08-prerequisites.jpeg}
+\end{minipage}
+\caption{Two checks on the populated ontology in Prot\'eg\'e. The metrics panel (left) summarizes the loaded vocabulary. The query and result excerpts (right) identify three skills with a statistics prerequisite.}
+\label{verify}
+\end{figure}
+
+For a second check, we ran the description logic query \texttt{cg:hasPrerequisite value Statistics} with instances enabled. The results include applied machine learning, model training and model evaluation. Evaluation depends on applied machine learning, which in turn depends on statistics. The transitive property makes the indirect connection available to the reasoner.
+
+In Python, Owlready2 invoked HermiT on each file. All three were consistent and had no unsatisfiable named classes. The script verified the classifications in Fig.~\ref{inference}, the membership of PK043 in EntryLevelPosting and the indirect prerequisite. In a separate copy, asserting that the Python technology was also a skill made the ontology inconsistent, as expected from the disjoint classes.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.84\textwidth]{dependencies.png}
+\caption{The application's graph for model evaluation. The arrows point from earlier study to later study. Python is already recorded. Statistics adds one step to the five gaps in the selected role.}
+\label{deps}
+\end{figure*}
+\subsection{Integrity checks and rules}
+Five Shapes Constraint Language (SHACL) shapes~\cite{shacl} checked the published and teaching graphs. Both conformed. An independent comparison found matching evidence for all 421 required posting--skill pairs in the full graph. Removing an importance value or introducing a prerequisite cycle caused validation to fail. These tests distinguish data completeness from logical consistency. OWL may permit an unspecified value where a data entry form must reject an empty field.
+
+A SHACL rule derives a partial match when a student shares a core skill with a represented role. In the teaching graph Demo01 shared three skills with AI and ML Engineer, two with Full Stack Developer and one with Backend Developer. Clearing the student's skill assertions removed all matches in a fresh run. The rule identifies overlap. Ranking requires an additional calculation using the size of each role profile.
+
+\section{Role Comparison and Learning Order}
+\subsection{Identifying core skills}
+Let $A_r$ denote the distinct advertisements for role $r$, and $R_{rs}$ the subset requiring skill $s$. For a threshold $\tau$, define the core set and the coverage of a reported skill set $S$ as
+\begin{align}
+ C_r(\tau)&=\{s : |R_{rs}| / |A_r| \geq \tau\},\label{cut}\\
+ \mathrm{coverage}(r,S)&=\frac{|S\cap C_r(\tau)|}{|C_r(\tau)|}.\label{score}
+\end{align}
+We evaluate (\ref{cut}) only for observed roles and (\ref{score}) only for nonempty core sets. The application uses $\tau=0.50$ and compares counts before rounding. For the seven AI and ML advertisements, a skill needs four required observations. Python qualifies with six. Counting the seventh mention would overstate the evidence even though the decision at this threshold would stay the same.
+
+\begin{table}[t]
+\caption{Sensitivity of the Core Set to the Required Share}
+\label{thresholds}
+\centering
+\begin{tabular*}{.94\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\hline
+Minimum required share & 40\% & 50\% & 60\% & 75\%\\
+Qualifying role--skill pairs & 71 & 60 & 38 & 21\\ \hline
+\end{tabular*}
+\end{table}
+
+Table~\ref{thresholds} quantifies the effect of this choice. Raising the cutoff from 50\% to 60\% removes 22 of the 60 qualifying pairs. For a track with four advertisements the change raises the minimum count from two to three. A single new observation can therefore change the advice in a small sample.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.93\textwidth]{match.png}
+\caption{CareerGraph showing three recorded skills out of eight for AI and ML Engineer. The ranking at left updates when the student adds or removes a skill. The bars at right show how many advertisements require each skill. The interface rounds 37.5\% to 38\%.}
+\label{profile}
+\end{figure*}
+\subsection{A worked example}
+For $S$ containing Python programming, SQL and communication, Data Engineer and Data and BI Analyst each match three of seven core skills (42.9\%). AI and ML Engineer matches three of eight (37.5\%), as shown in Fig.~\ref{profile}. The same numerator gives different coverage because the roles have different core sets. A student can inspect any skill to see which employers contributed to its count.
+
+For the AI and ML track, the five unrecorded skills are AI agent development, applied machine learning, large language model integration, model evaluation and prompt engineering. We treat these gaps as prompts for the student to review. No assumption about proficiency or the probability of an interview follows from the score.
+
+
+\subsection{Ordering prerequisites}
+The learning planner uses 28 directed prerequisite links, each with a rationale and a source. For example, the machine learning preparation guide lists programming and mathematical foundations~\cite{google}. We use these sources to propose a learning order independently of the employer frequency counts.
+
+A depth-first traversal collects the prerequisites of unrecorded targets and checks for cycles. The planner eliminates duplicates and known skills, then orders the remaining nodes so each prerequisite precedes its dependent. Fig.~\ref{deps} explains why the student sees six steps for five gaps. Recording statistics reduces the plan to five steps while the coverage score stays at three of eight. Statistics supports the plan without crossing the role's threshold.
+
+
+\begin{figure}[t]
+\centering
+\capview{780}{249}{1132}{427}{.49\columnwidth}{04-python-required.jpeg}\hfill
+\capview{780}{249}{1132}{427}{.49\columnwidth}{05-python-option.jpeg}
+\caption{The two Python observations in Prot\'eg\'e. PK024 (left) records a requirement and PK033 (right) records an alternative. Query 05 reads these properties directly.}
+\label{evidence}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.90\textwidth]{wikidata.png}
+\caption{Query 09 in the application using the saved Wikidata reference data. The join uses entity identifiers and returns five English descriptions.}
+\label{wd}
+\end{figure*}
+\section{Query Evaluation and Publication}
+\subsection{Competency questions}
+Table~\ref{queries} pairs the information needs with the saved results. The query laboratory and Python test suite use the same ten query files. Eight operate on local data. Two join technologies to external data through SPARQL \texttt{SERVICE}~\cite{fed}.
+
+\begin{table}[t]
+\caption{Competency Questions and Observed Answers}
+\label{queries}
+\centering
+\begin{tabular}{@{}r@{\hspace{5pt}}>{\raggedright\arraybackslash}p{.49\columnwidth}@{\hspace{4pt}}>{\raggedright\arraybackslash}p{.40\columnwidth}@{}}
+\hline
+ID & Question & Answer\\ \hline
+01 & Which skills are core to AI/ML? & Eight skills\\[3pt]
+02 & Which roles belong to each field? & Eight roles in six fields\\[3pt]
+03 & Which roles rank first for the student? & Two data tracks tie at 3/7\\[3pt]
+04 & Which AI/ML skills are absent from the profile? & Five, including model evaluation\\[3pt]
+05 & How do AI/ML postings describe Python? & Six required, one option\\[3pt]
+06 & What precedes model evaluation? & Three prerequisite edges\\[3pt]
+07 & Which skills do employers require by field? & 193 field--skill pairs\\[3pt]
+08 & Which entry tracks have at most three gaps for the extended profile? & Backend Developer, zero gaps\\[3pt]
+09 & What does Wikidata say about linked tools? & Five English descriptions\\[3pt]
+10 & Which DBpedia labels identify AI/ML technologies? & Twelve English labels\\ \hline
+\end{tabular}
+\end{table}
+
+Fig.~\ref{evidence} shows the two observations that motivated the design. The following pattern from Query 05 illustrates the join. Here \texttt{cg:}, \texttt{role:} and \texttt{skill:} abbreviate the local ontology, role and skill namespaces. The full query returns human-readable labels for the advertisement and employer alongside the original URL.
+
+\noindent\begin{minipage}{\columnwidth}\footnotesize
+\begin{verbatim}
+SELECT ?job ?importance WHERE {
+  ?job cg:advertisesRole role:AIMLEngineer ;
+       cg:hasEvidence ?e .
+  ?e cg:observedSkill skill:PythonProgramming ;
+     cg:hasImportance/rdfs:label ?importance .
+}
+\end{verbatim}
+\end{minipage}\par
+Filtering only on \texttt{requiresSkill} would lose PK033, obscuring the difference between six and seven in the opening example. Query 06 uses a property path over direct prerequisites to retrieve the rationale for each step.
+
+Query 08 extends the example with object-oriented programming, problem solving and programming fundamentals. It requires an explicitly entry-level posting and retains roles with at most three missing candidates. An optional pattern preserves a role with no missing skills, so Backend Developer appears with zero gaps.
+
+\subsection{Federation and deployment}
+The Python service loads Turtle into Oxigraph and exposes a local SPARQL endpoint. A second store can serve a dated snapshot of the remote triples. Wikidata supplies descriptions such as the purpose of Docker (Fig.~\ref{wd}), and DBpedia resolves abbreviated names such as AWS to Amazon Web Services. These joins add information without changing the requirement counts.
+
+
+
+The \href{https://careergraph-pakistan.atta-dev.workers.dev/}{public application}, \href{https://careergraph-pakistan.atta-dev.workers.dev/\#queries}{query laboratory}, \href{https://careergraph-pakistan.atta-dev.workers.dev/sparql}{read-only endpoint} and \href{https://careergraph-pakistan.atta-dev.workers.dev/graph.ttl}{Turtle download} share a deployment.\footnote{\url{https://careergraph-pakistan.atta-dev.workers.dev/} The service and data paths are \texttt{/sparql} and \texttt{/graph.ttl}.} The public worker evaluates a bounded subset of \texttt{SELECT} and \texttt{ASK} with a 500-row ceiling. Public presets default to saved reference data. Disabling the snapshot runs fixed technology lookups in the browser. Native \texttt{SERVICE} execution is available on the local Python server. The live browser check on 22 December 2026 recovered the same five descriptions and twelve labels as the saved results. Snapshots support repeatable demonstrations during remote service outages.
+
+\subsection{From query results to the user interface}
+The server builds a catalog from the graph. Selecting a role sends the role and skill identifiers to the planning service. Each response includes ranks, gaps and an ordered plan. A sequence number prevents a delayed response from overriding a newer selection. The server stores no student profile.
+
+The plus and check controls change the profile. Selecting a skill name opens its evidence without changing coverage. Phones display the graph vertically and group query results by record.
+
+\balance
+\subsection{Reproducing the results}
+The Python client saved the ten results as SPARQL JSON. In query order the row counts were 8, 8, 8, 5, 7, 3, 193, 1, 5 and 12. Query 03 returns all eight roles, including the two leaders in Table~\ref{queries}. We also compared external identifiers and English values because equal counts alone do not establish equal answers.
+
+We tested all eight roles and every prerequisite diagram in Chrome at seven widths from 320 to 1440 pixels. The checks covered layout overflow, node labels, keyboard selection and three representative queries. To reproduce the student case, reset the profile, inspect Python evidence, then add statistics and compare the learning plan with Fig.~\ref{deps}. The app traverses asserted edges while HermiT computes the transitive relationship separately.
+
+\section{Limitations and Conclusion}
+Two employers, Joblogic and 10Pearls, contribute 16 of the 44 postings. Only four postings explicitly target entry-level applicants, and 13 leave seniority unclear. The sample provides weak evidence for generalizing to new graduates across Pakistan. The labels also lose the grouping of alternatives within a sentence. Future work should encode those groups, collect more entry-level advertisements and measure agreement between independent annotators.
+
+CareerGraph makes the effect of modeling choices inspectable. A student can trace a Python requirement to an individual employer, see how a cutoff affects the role profile and explain why studying statistics shortens the learning plan without changing the score.
+
+
+\begin{thebibliography}{00}
+\bibitem{game} Game District, ``Senior ML Engineer,'' job advertisement, accessed Dec. 18, 2026. [Online]. Available: \url{https://gamedistrict.applytojob.com/apply/3MSmxuD0j1/Senior-ML-Engineer}
+\bibitem{pearls} 10Pearls, ``AI Automation Engineer,'' job advertisement, accessed Dec. 18, 2026. [Online]. Available: \url{https://10pearls.applytojob.com/apply/3XyCgYgvx3/AI-Automation-Engineer}
+\bibitem{owl} P. Hitzler, M. Kr\"otzsch, B. Parsia, P. F. Patel-Schneider, and S. Rudolph, Eds., ``OWL 2 Web Ontology Language primer,'' 2nd ed., W3C Recommendation, Dec. 2012. [Online]. Available: \url{https://www.w3.org/TR/owl2-primer/}
+\bibitem{sparql} S. Harris and A. Seaborne, Eds., ``SPARQL 1.1 query language,'' W3C Recommendation, Mar. 2013. [Online]. Available: \url{https://www.w3.org/TR/sparql11-query/}
+\bibitem{schema} Schema.org, ``JobPosting.'' [Online]. Available: \url{https://schema.org/JobPosting}
+\bibitem{skos} A. Miles and S. Bechhofer, Eds., ``SKOS Simple Knowledge Organization System reference,'' W3C Recommendation, Aug. 2009. [Online]. Available: \url{https://www.w3.org/TR/skos-reference/}
+\bibitem{shacl} H. Knublauch and D. Kontokostas, Eds., ``Shapes Constraint Language (SHACL),'' W3C Recommendation, Jul. 2017. [Online]. Available: \url{https://www.w3.org/TR/shacl/}
+\bibitem{google} Google, ``Machine learning crash course: Prerequisites and prework.'' [Online]. Available: \url{https://developers.google.com/machine-learning/crash-course/prereqs-and-prework}
+\bibitem{fed} E. Prud'hommeaux and C. Buil-Aranda, Eds., ``SPARQL 1.1 federated query,'' W3C Recommendation, Mar. 2013. [Online]. Available: \url{https://www.w3.org/TR/sparql11-federated-query/}
+\end{thebibliography}
+\end{document}

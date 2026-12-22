@@ -1,0 +1,45 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix cg: <https://example.org/careergraph/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix shape: <https://example.org/careergraph/shapes/> .
+
+shape:Posting a sh:NodeShape ;
+  sh:targetClass cg:JobPosting ;
+  sh:property [ sh:path cg:jobTitle ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] ;
+  sh:property [ sh:path cg:postedBy ; sh:minCount 1 ; sh:maxCount 1 ; sh:class cg:Company ] ;
+  sh:property [ sh:path cg:advertisesRole ; sh:minCount 1 ; sh:maxCount 1 ; sh:class cg:JobRole ] ;
+  sh:property [ sh:path dct:source ; sh:minCount 1 ; sh:nodeKind sh:IRI ; sh:pattern "^https?://" ] ;
+  sh:property [ sh:path cg:hasEvidence ; sh:minCount 1 ; sh:class cg:SkillEvidence ] ;
+  sh:property [ sh:path ( cg:hasEvidence cg:observedSkill ) ; sh:equals cg:mentionsSkill ] ;
+  sh:property [ sh:path cg:minYears ; sh:lessThanOrEquals cg:maxYears ] .
+
+shape:Evidence a sh:NodeShape ;
+  sh:targetClass cg:SkillEvidence ;
+  sh:property [ sh:path cg:evidenceFor ; sh:minCount 1 ; sh:maxCount 1 ; sh:class cg:JobPosting ] ;
+  sh:property [ sh:path [ sh:inversePath cg:hasEvidence ] ; sh:equals cg:evidenceFor ] ;
+  sh:property [ sh:path cg:observedSkill ; sh:minCount 1 ; sh:maxCount 1 ; sh:class cg:Skill ] ;
+  sh:property [ sh:path cg:hasImportance ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:in ( cg:Required cg:Preferred cg:Option cg:Mentioned ) ] .
+
+shape:RoleSkill a sh:NodeShape ;
+  sh:targetClass cg:RoleSkillSummary ;
+  sh:property [ sh:path cg:summaryRole ; sh:class cg:JobRole ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path cg:summarySkill ; sh:class cg:Skill ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path cg:coreCandidate ; sh:datatype xsd:boolean ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+shape:Advice a sh:NodeShape ;
+  sh:targetClass cg:PrerequisiteAdvice ;
+  sh:property [ sh:path cg:priorSkill ; sh:minCount 1 ; sh:maxCount 1 ; sh:class cg:Skill ] ;
+  sh:property [ sh:path cg:learningTarget ; sh:minCount 1 ; sh:maxCount 1 ; sh:class cg:Skill ] ;
+  sh:property [ sh:path cg:rationale ; sh:minCount 1 ; sh:minLength 1 ] ;
+  sh:property [ sh:path dct:source ; sh:minCount 1 ; sh:nodeKind sh:IRI ] .
+
+shape:LearningOrder a sh:NodeShape ;
+  sh:targetSubjectsOf cg:directPrerequisite ;
+  sh:sparql [
+    sh:message "A skill cannot lead back to itself through prerequisite links." ;
+    sh:select """SELECT $this WHERE {
+       $this <https://example.org/careergraph/ontology#directPrerequisite>+ $this .
+    }"""
+  ] .

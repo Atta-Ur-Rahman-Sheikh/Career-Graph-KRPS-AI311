@@ -1,0 +1,24 @@
+{
+  "head": {
+    "vars": [
+      "role",
+      "gaps"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "role": {
+          "type": "literal",
+          "value": "Backend Developer",
+          "xml:lang": "en"
+        },
+        "gaps": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

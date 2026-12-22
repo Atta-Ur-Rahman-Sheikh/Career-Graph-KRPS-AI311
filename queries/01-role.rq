@@ -1,0 +1,10 @@
+# Which candidate skills and technologies support the AI and ML track?
+PREFIX cg: <https://example.org/careergraph/ontology#>
+PREFIX role: <https://example.org/careergraph/role/>
+PREFIX skill: <https://example.org/careergraph/skill/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?skill ?technology WHERE {
+  role:AIMLEngineer cg:hasCoreCandidate ?s .
+  ?s cg:skillName ?skill .
+  OPTIONAL { ?s cg:usesTechnology/rdfs:label ?technology }
+} ORDER BY ?skill

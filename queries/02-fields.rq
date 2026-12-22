@@ -1,0 +1,8 @@
+# Which roles belong to each computing field?
+PREFIX cg: <https://example.org/careergraph/ontology#>
+PREFIX role: <https://example.org/careergraph/role/>
+PREFIX skill: <https://example.org/careergraph/skill/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?field ?role WHERE {
+  ?r cg:belongsToField/rdfs:label ?field ; rdfs:label ?role .
+} ORDER BY ?field ?role

@@ -1,0 +1,5 @@
+Demo01 | annotated subset | rule-based overlap only
+AIMLEngineer  |  Communication, PythonProgramming, SQL
+BackendDeveloper  |  Communication
+FullStackDeveloper  |  Communication, PythonProgramming
+Negative control passed. No recorded skills produced no inferred matches.

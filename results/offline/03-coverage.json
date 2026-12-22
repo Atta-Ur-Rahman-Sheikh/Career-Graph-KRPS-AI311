@@ -1,0 +1,190 @@
+{
+  "head": {
+    "vars": [
+      "role",
+      "covered",
+      "total",
+      "coverage"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "role": {
+          "type": "literal",
+          "value": "Data Engineer",
+          "xml:lang": "en"
+        },
+        "covered": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "total": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "coverage": {
+          "type": "literal",
+          "value": "0.428571428571428571",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      },
+      {
+        "role": {
+          "type": "literal",
+          "value": "Data and BI Analyst",
+          "xml:lang": "en"
+        },
+        "covered": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "total": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "coverage": {
+          "type": "literal",
+          "value": "0.428571428571428571",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      },
+      {
+        "role": {
+          "type": "literal",
+          "value": "AI and ML Engineer",
+          "xml:lang": "en"
+        },
+        "covered": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "total": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "coverage": {
+          "type": "literal",
+          "value": "0.375",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      },
+      {
+        "role": {
+          "type": "literal",
+          "value": "Backend Developer",
+          "xml:lang": "en"
+        },
+        "covered": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "total": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "coverage": {
+          "type": "literal",
+          "value": "0.25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      },
+      {
+        "role": {
+          "type": "literal",
+          "value": "Full Stack Developer",
+          "xml:lang": "en"
+        },
+        "covered": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "total": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "coverage": {
+          "type": "literal",
+          "value": "0.181818181818181818",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      },
+      {
+        "role": {
+          "type": "literal",
+          "value": "Mobile Developer",
+          "xml:lang": "en"
+        },
+        "covered": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "total": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "coverage": {
+          "type": "literal",
+          "value": "0.166666666666666666",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      },
+      {
+        "role": {
+          "type": "literal",
+          "value": "Software QA Engineer",
+          "xml:lang": "en"
+        },
+        "covered": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "total": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "coverage": {
+          "type": "literal",
+          "value": "0.166666666666666666",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      },
+      {
+        "role": {
+          "type": "literal",
+          "value": "Cloud and DevOps Engineer",
+          "xml:lang": "en"
+        },
+        "covered": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "total": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "coverage": {
+          "type": "literal",
+          "value": "0.090909090909090909",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

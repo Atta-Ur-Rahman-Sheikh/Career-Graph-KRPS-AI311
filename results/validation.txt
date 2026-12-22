@@ -1,0 +1,6 @@
+Export matches source graph after string, number and blank-node normalization (12256 triples).
+Published graph conforms to all five SHACL shapes.
+421 required posting-skill pairs agree with their observations.
+Teaching subset conforms to all five SHACL shapes.
+34 required posting-skill pairs agree with their observations.
+Negative controls passed. Missing importance and a prerequisite cycle were both rejected.
